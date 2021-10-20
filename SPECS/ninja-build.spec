@@ -4,7 +4,7 @@
 
 Name:           ninja-build
 Version:        1.10.2
-Release:        3%{?dist}
+Release:        3.1%{?dist}
 Summary:        Small build system with a focus on speed
 License:        ASL 2.0
 URL:            https://ninja-build.org/
@@ -84,6 +84,9 @@ ln -s ninja %{buildroot}%{_bindir}/ninja-build
 %{_rpmmacrodir}/macros.ninja
 
 %changelog
+* Tue Oct 19 2021 Justin Vreeland <jvreeland@twitter.com> - 1.10.2-3.1
+- Bump/Add extraver for aarch64 rebuild
+
 * Fri Mar 05 2021 Igor Raits <ignatenkobrain@fedoraproject.org> - 1.10.2-3
 - import ninja-build-1.10.2-3.fc35
 
